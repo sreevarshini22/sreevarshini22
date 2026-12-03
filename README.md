@@ -7,21 +7,13 @@ I build projects with Python, machine learning and quantum computing, and create
 
 🛠️ Skills & Tools
 
-Languages
+Languages: Python JavaScript
 
-Show Image Show Image
+AI / ML, Quantum & Data: NumPy Pandas Matplotlib scikit-learn TensorFlow PyTorch PennyLane Qiskit
 
-AI / ML, Quantum & Data
+Web & Databases: HTML CSS React Tailwind CSS Flask MySQL MongoDB PostgreSQL SQLite Supabase
 
-Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image
-
-Web & Databases
-
-Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image
-
-Tools
-
-Show Image Show Image Show Image Show Image Show Image
+Tools: Git GitHub VS Code Jupyter Google Colab
 
 🚀 Featured Projects
 1. ⚛️ Q-DruGenius: Quantum-Enhanced Drug Discovery
@@ -59,5 +51,6 @@ Built a document analysis application that extracts and processes text from docu
 Tech: Python NLP Machine Learning
 
 📫 Connect With Me
-
-LinkedIn Email GitHub
+💼 LinkedIn: korrapati-sreevarshini
+📧 Email: sreevarshinikorrapati@gmail.com
+💻 GitHub: sreevarshini22
